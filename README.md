@@ -1,46 +1,57 @@
-🔌 Arduino Analog Data Acquisition System
+# Arduino Analog Data Acquisition System
 
-📌 Project Overview
+An Arduino-based Analog Data Acquisition System that acquires real-time environmental data using analog and digital sensors. The system reads temperature, and humidity values and displays the processed data through the Arduino Serial Monitor.
 
-This project implements an Arduino-based Analog Data Acquisition System that collects real-world sensor data and converts analog signals into digital values using ADC. The system monitors soil moisture, temperature, and humidity for environmental sensing applications.
+## Features
 
+- Real-time sensor data acquisition
+- Analog-to-Digital Conversion (ADC)
+- Temperature and humidity monitoring using DHT11
+- Serial Monitor output
 
-🎯 Objectives
+## Components Used
 
-* Convert analog sensor signals into digital data
-  
-* Monitor environmental parameters in real time
-  
-* Learn ADC interfacing with microcontrollers
-  
-* Display sensor data via Serial Monitor
+### Hardware
+- Arduino Uno/Nano
+- DHT11 Temperature & Humidity Sensor
+- Breadboard
+- Jumper Wires
 
+### Software
+- Arduino IDE
 
-⚙️ Components Used
+## Circuit Connections
 
-* Arduino Uno/Nano
-* DHT11 Temperature & Humidity Sensor
-* Soil Moisture Sensor
-* Breadboard & Jumper Wires
-*Software: Arduino IDE
+| Component | Arduino Pin |
+|----------|-------------|
+| DHT11 Data | Digital Pin 2 |
+| VCC | 5V |
+| GND | GND |
 
-🔌 Circuit Connections
+## Project Files
 
-* DHT11 Data Pin → Digital Pin 2
-* Soil Moisture Sensor → Analog Pin A0
-* VCC → 5V
-* GND → Ground
+- `ADC.ino` – Arduino source code
 
+## How to Run
 
- 💻 Code
+1. Open `ADC.ino` in Arduino IDE.
+2. Select the appropriate Arduino board and COM port.
+3. Upload the code to the Arduino board.
+4. Open the Serial Monitor to view sensor readings.
 
-Main Arduino code available in:
-ADC.ino
+## Applications
 
+- Environmental monitoring
+- Embedded systems learning
+- Sensor interfacing
+- Data acquisition systems
 
-▶️ Working Principle
+## Future Improvements
 
-Sensors generate analog signals based on environmental conditions.
-The Arduino ADC converts these signals into digital values which are processed and displayed through the Serial Monitor.
+- LCD/OLED display integration
+- IoT-based remote monitoring using ESP8266/ESP32
+- Cloud-based data logging
+- Mobile application integration
+
 
 
